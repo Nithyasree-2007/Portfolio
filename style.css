@@ -1,11 +1,11 @@
-body{
-    font-family: Momo trust display ;
+body {
+    font-family: Momo trust display;
     background-color: white;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 
-nav{
+nav {
     position: sticky;
     top: 0px;
     background-color: darkgrey;
@@ -13,39 +13,47 @@ nav{
     padding-top: 5px;
     height: 50px;
 }
-.two{
+
+.two {
     display: inline;
     padding-left: 5px;
 }
-.three{
+
+.three {
     display: inline;
-    padding-left: 630px ;
+    padding-left: 630px;
 }
-.four{
+
+.four {
     display: inline;
     padding-left: 35px;
 }
-a{
+
+a {
     text-decoration: none;
     color: black;
     /* transition-duration: 2s; */
 
 }
-a:hover{
+
+a:hover {
     text-decoration: underline;
 }
-.star{
+
+.star {
     display: flex;
     flex-wrap: wrap;
     height: 450px;
 }
-.yes{
+
+.yes {
     height: 390px;
     width: 540px;
-    margin-left:190px;
+    margin-left: 190px;
     margin-top: 45px;
 }
-.no{
+
+.no {
     height: 300px;
     width: 280px;
     margin-left: 0px;
@@ -53,145 +61,162 @@ a:hover{
     transition: transform 0.5s;
     position: static;
 }
-.image{
+
+.image {
     height: 300px;
-    width: 260px;
-    margin-left: 20px; 
+    width: 290px;
+    margin-left: 20px;
     margin-top: 10px;
 
 }
-.no:hover{
-     transform: scale(1.1);
+
+.no:hover {
+    transform: scale(1.1);
 }
 
-.heading{
+.heading {
     text-align: center;
     color: dodgerblue;
 }
-.head{
+
+.head {
     text-align: center;
     color: black;
-    
-}
-.header{
-   text-align: center;
-   color: black;
-}
-.b1{
-background-color: dodgerblue;
-color: azure;
-border-radius: 30px;
-height: 45px;
-width: 150px;
 
-border-width: 2px;
-margin-left: 185px;
-transition: transform 0.5s;
-border: none;
 }
-.b1:hover{
-     box-shadow: 2px 2px 5px 2px gray;
+
+.header {
+    text-align: center;
+    color: black;
+}
+
+.b1 {
+    background-color: dodgerblue;
+    color: azure;
+    border-radius: 30px;
+    height: 45px;
+    width: 150px;
+
+    border-width: 2px;
+    margin-left: 185px;
+    transition: transform 0.5s;
+    border: none;
+}
+
+.b1:hover {
+    box-shadow: 2px 2px 5px 2px gray;
     transform: scale(1.1);
 }
-.black{
+
+.black {
     height: 500px;
     width: 1000px;
     margin-left: 100px;
     background-color: lightgray;
     margin-top: -9px;
 }
-.white{
+
+.white {
     height: 300px;
     width: 800px;
     margin-left: 200px;
     display: flex;
     flex-wrap: wrap;
-    
-}
-.b2{
-height: 62px;
-width: 80px;
-margin-left: 50px;
-margin-top: 50px;
-border-radius: 20px;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
 
 }
-.b2:hover{
+
+.b2 {
+    height: 62px;
+    width: 80px;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 20px;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
+
+}
+
+.b2:hover {
     transform: scale(1.1);
     background-color: dodgerblue;
     color: white;
     box-shadow: 2px 2px 5px 2px gray;
 }
-.b3{
-    height: 62px; 
+
+.b3 {
+    height: 62px;
     width: 70px;
     margin-top: 50px;
     margin-left: 50px;
     border-radius: 20px;
     border: none;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b3:hover{
+
+.b3:hover {
     transform: scale(1.1);
     background-color: dodgerblue;
     color: white;
-        box-shadow: 2px 2px 5px 2px gray;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b4{
-    height: 62px; 
+
+.b4 {
+    height: 62px;
     width: 100px;
     margin-top: 50px;
     margin-left: 50px;
     border-radius: 20px;
     border: none;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b4:hover{
+
+.b4:hover {
     transform: scale(1.1);
     background-color: dodgerblue;
     color: white;
-        box-shadow: 2px 2px 5px 2px gray;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b5{
+
+.b5 {
     margin-top: 50px;
     margin-left: 50px;
     border: none;
-transition: transform 0.5s;
+    transition: transform 0.5s;
 
-height: 62px;
-width: 105px;
-border-radius: 20px;
-border-color: gray;
-border: none;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
+    height: 62px;
+    width: 105px;
+    border-radius: 20px;
+    border-color: gray;
+    border: none;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b5:hover{
+
+.b5:hover {
     transform: scale(1.1);
     background-color: dodgerblue;
     color: white;
-        box-shadow: 2px 2px 5px 2px gray;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b6{
+
+.b6 {
     height: 62px;
     width: 120px;
     margin-top: 50px;
@@ -199,83 +224,91 @@ box-shadow:2px 2px 5px 2px gray  ;
     border-radius: 20px;
     /* border-color: gray; */
     border: none;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.b6:hover{
-    transform: scale(1.1);
-    background-color: dodgerblue;
-    color: white;
-        box-shadow: 2px 2px 5px 2px gray;
-}
-.b7{
-    margin-top: 30px;
-    margin-left: 30px;
-    height: 62px;
-    width: 120px;
-    border-radius: 20px;
-/* border-color: gray; */
-border: none;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
-}
-.b7:hover{
-    transform: scale(1.1);
-    background-color: dodgerblue;
-    color: white;
-        box-shadow: 2px 2px 5px 2px gray;
-}
-.b8{
-    margin-top: 30px;
-    margin-left: 30px;
-    height: 62px;
-    width: 120px ;
-    border-radius: 20px;
-/* border-color: gray; */
-border: none;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
-}
-.b8:hover{
-    transform: scale(1.1);
-    background-color: dodgerblue;
-    color: white;
-        box-shadow: 2px 2px 5px 2px gray;
-}
-.b9{
-    margin-top: 30px;
-    margin-left: 30px; 
-    height: 62px;
-    width: 120px;
-    border-radius: 20px;
-/* border-color: gray; */
-border: none;
-transition: transform 0.5s;
-background-color: azure;
-color: dodgerblue;
-font-weight: 600;
-border: none;
-box-shadow:2px 2px 5px 2px gray  ;
-}
-.b9:hover{
+
+.b6:hover {
     transform: scale(1.1);
     background-color: dodgerblue;
     color: white;
     box-shadow: 2px 2px 5px 2px gray;
 }
-.xxx{
+
+.b7 {
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 62px;
+    width: 120px;
+    border-radius: 20px;
+    /* border-color: gray; */
+    border: none;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
+}
+
+.b7:hover {
+    transform: scale(1.1);
+    background-color: dodgerblue;
+    color: white;
+    box-shadow: 2px 2px 5px 2px gray;
+}
+
+.b8 {
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 62px;
+    width: 120px;
+    border-radius: 20px;
+    /* border-color: gray; */
+    border: none;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
+}
+
+.b8:hover {
+    transform: scale(1.1);
+    background-color: dodgerblue;
+    color: white;
+    box-shadow: 2px 2px 5px 2px gray;
+}
+
+.b9 {
+    margin-top: 30px;
+    margin-left: 30px;
+    height: 62px;
+    width: 120px;
+    border-radius: 20px;
+    /* border-color: gray; */
+    border: none;
+    transition: transform 0.5s;
+    background-color: azure;
+    color: dodgerblue;
+    font-weight: 600;
+    border: none;
+    box-shadow: 2px 2px 5px 2px gray;
+}
+
+.b9:hover {
+    transform: scale(1.1);
+    background-color: dodgerblue;
+    color: white;
+    box-shadow: 2px 2px 5px 2px gray;
+}
+
+.xxx {
     height: 400px;
     width: 1000px;
     margin-left: 100px;
@@ -284,7 +317,8 @@ box-shadow:2px 2px 5px 2px gray  ;
     display: flex;
     border-radius: 20px;
 }
-.aaa{
+
+.aaa {
     height: 305px;
     width: 290px;
     background-color: azure;
@@ -294,34 +328,40 @@ box-shadow:2px 2px 5px 2px gray  ;
     transition: transform 0.5s;
 
 }
-.aaa:hover{
+
+.aaa:hover {
     transform: scale(1.1);
 }
-.bbb{
-    height: 305px;
-    width: 290px;
-    background-color: azure;
-    margin-top: 50px ;
-    margin-left: 40px;
-    border-radius: 20px;
-     transition: transform 0.5s;
-}
-.bbb:hover{
-     transform: scale(1.1);
-}
-.ccc{
+
+.bbb {
     height: 305px;
     width: 290px;
     background-color: azure;
     margin-top: 50px;
-    margin-left:40px ;
+    margin-left: 40px;
     border-radius: 20px;
-     transition: transform 0.5s;
+    transition: transform 0.5s;
 }
-.ccc:hover{
-     transform: scale(1.1);
+
+.bbb:hover {
+    transform: scale(1.1);
 }
-.buttonwidth{
+
+.ccc {
+    height: 305px;
+    width: 290px;
+    background-color: azure;
+    margin-top: 50px;
+    margin-left: 40px;
+    border-radius: 20px;
+    transition: transform 0.5s;
+}
+
+.ccc:hover {
+    transform: scale(1.1);
+}
+
+.buttonwidth {
     height: 40px;
     margin-left: 40px;
     border-radius: 20px;
@@ -331,17 +371,20 @@ box-shadow:2px 2px 5px 2px gray  ;
     border: none;
     box-shadow: 2px 2px 5px 2px gray;
 }
-.buttonwidth:hover{
+
+.buttonwidth:hover {
     transform: scale(1.1);
-     box-shadow: 2px 2px 5px 2px gray;
+    box-shadow: 2px 2px 5px 2px gray;
 }
-.twelve{
+
+.twelve {
     height: 300px;
     /* background-color: darksalmon; */
     width: 700px;
     margin-left: 240px;
 }
-.ten{
+
+.ten {
     height: 45px;
     margin-left: 65px;
     border-radius: 20px;
@@ -352,9 +395,10 @@ box-shadow:2px 2px 5px 2px gray  ;
     border: none;
     box-shadow: 2px 2px 5px 2px gray;
     transition: transform 0.5s;
-    
+
 }
-.nine{
+
+.nine {
     height: 45px;
     margin-left: 65px;
     border-radius: 20px;
@@ -366,27 +410,30 @@ box-shadow:2px 2px 5px 2px gray  ;
     box-shadow: 2px 2px 5px 2px gray;
     transition: transform 0.5s;
 }
-.nine:hover{
+
+.nine:hover {
     transform: scale(1.1);
-     box-shadow: 2px 2px 5px 2px gray;
-     background-color: dodgerblue;
+    box-shadow: 2px 2px 5px 2px gray;
+    background-color: dodgerblue;
     color: white;
 
 }
-.eight:hover{
+
+.eight:hover {
     transform: scale(1.1);
-     box-shadow: 2px 2px 5px 2px gray;
-     background-color: dodgerblue;
-    color: white;
-}
-.ten:hover{
-    transform: scale(1.1);
-     box-shadow: 2px 2px 5px 2px gray;
-     background-color: dodgerblue;
+    box-shadow: 2px 2px 5px 2px gray;
+    background-color: dodgerblue;
     color: white;
 }
 
-.eight{
+.ten:hover {
+    transform: scale(1.1);
+    box-shadow: 2px 2px 5px 2px gray;
+    background-color: dodgerblue;
+    color: white;
+}
+
+.eight {
     height: 45px;
     margin-left: 220px;
     margin-top: 25px;
@@ -399,8 +446,9 @@ box-shadow:2px 2px 5px 2px gray  ;
     box-shadow: 2px 2px 5px 2px gray;
     transition: transform 0.5s;
 }
-.bag{
-height: 80px;
-background-color:lightgray ;
+
+.bag {
+    height: 80px;
+    background-color: lightgray;
 
 }
